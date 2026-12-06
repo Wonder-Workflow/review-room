@@ -172,7 +172,6 @@ Posts in the markdown are oldest first. A missing staff room is recorded as miss
 
 The fake service state is included. Set `FAKE_SERVICE_URL` if the service is not at `http://127.0.0.1:8787`. If that variable is unset and nothing is listening there, the export reads `data/state/` instead.
 
-
 ## Run the tests
 
 ```bash
