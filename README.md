@@ -62,7 +62,7 @@ For the legit case, inject `--case legit` (review id `rev-legit`) and post a rep
 npm run reset
 ```
 
-Reset deletes `reviews.json`, `replies.json`, and `reports.json` under `data/state/`. It does not change the files in `data/`. Run it before each case. `STATE_DIR` selects another directory. `PORT` selects another port. If `HOST` is anything other than `127.0.0.1`, the process exits and does not listen.
+Reset deletes `reviews.json`, `replies.json`, and `reports.json` under `data/state/`. It does not change the files in `data/`. Run it before each case. `PORT` selects another port. If `HOST` is anything other than `127.0.0.1`, the process exits and does not listen.
 
 ## Set up Switch Console
 
@@ -172,7 +172,6 @@ Posts in the markdown are oldest first. A missing staff room is recorded as miss
 
 The fake service state is included. Set `FAKE_SERVICE_URL` if the service is not at `http://127.0.0.1:8787`. If that variable is unset and nothing is listening there, the export reads `data/state/` instead.
 
-`transcripts/` is gitignored.
 
 ## Run the tests
 
